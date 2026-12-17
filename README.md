@@ -32,8 +32,8 @@ Loan EMI Calculator is a responsive loan planning tool that helps users estimate
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/1prasadjr/KnowRAG.git
-   cd KnowRAG
+   git clone https://github.com/1prasadjr/LoanEMIcalc.git
+   cd LoanEMIcalc
    ```
 
 2. Enter the application directory:
