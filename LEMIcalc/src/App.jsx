@@ -3,7 +3,6 @@ import './App.css'
 
 const translations = {
   en: {
-    tagline: 'Financial Guidance & Planning',
     calculator: 'EMI Calculator',
     about: 'About',
     language: 'हिन्दी',
@@ -57,7 +56,6 @@ const translations = {
     monthsShort: 'Mos',
   },
   hi: {
-    tagline: 'वित्तीय मार्गदर्शन और योजना',
     calculator: 'ईएमआई कैलकुलेटर',
     about: 'परिचय',
     language: 'English',
